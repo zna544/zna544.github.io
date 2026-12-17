@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>マイアプリ一覧</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      background-color: #f4f6f8;
+      color: #1f2937;
+      line-height: 1.6;
+      padding: 24px 16px 40px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    header h1 {
+      font-size: 1.6rem;
+      color: #111827;
+      margin-bottom: 6px;
+    }
+    header p {
+      font-size: 0.92rem;
+      color: #6b7280;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 18px 20px;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+    .card:hover, .card:active {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+      border-color: #3b82f6;
+    }
+    .badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: bold;
+      color: #1d4ed8;
+      background-color: #eff6ff;
+      border-radius: 999px;
+      padding: 2px 10px;
+      margin-bottom: 8px;
+    }
+    .card-title {
+      font-size: 1.08rem;
+      font-weight: bold;
+      color: #111827;
+      margin-bottom: 6px;
+    }
+    .card-desc {
+      font-size: 0.86rem;
+      color: #4b5563;
+      flex-grow: 1;
+    }
+    footer {
+      text-align: center;
+      margin-top: 36px;
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>マイアプリ一覧</h1>
+      <p>公開中の自作ツール・アプリへの入口ページ</p>
+    </header>
+
+    <div class="grid">
+      <a class="card" href="https://zna544.github.io/keiba02/" target="_blank" rel="noopener">
+        <span class="badge">競馬</span>
+        <div class="card-title">極・競馬AI予想シミュレーター（新版）</div>
+        <div class="card-desc">機能や画面を拡張した新しい版のシミュレーター</div>
+      </a>
+
+      <a class="card" href="https://zna544.github.io/keiba/" target="_blank" rel="noopener">
+        <span class="badge">競馬</span>
+        <div class="card-title">極・競馬AI予想シミュレーター（初期版）</div>
+        <div class="card-desc">最初に作成した競馬予想シミュレーター</div>
+      </a>
+
+      <a class="card" href="https://zna544.github.io/camera/" target="_blank" rel="noopener">
+        <span class="badge">現場</span>
+        <div class="card-title">シンプル工事写真アプリ（国交省基準対応版）</div>
+        <div class="card-desc">国交省基準に対応した工事写真の撮影アプリ</div>
+      </a>
+
+      <a class="card" href="https://zna544.github.io/dam-card/" target="_blank" rel="noopener">
+        <span class="badge">収集</span>
+        <div class="card-title">ダムカード・ポケット</div>
+        <div class="card-desc">デジタルコレクションバインダー形式の管理アプリ</div>
+      </a>
+
+      <a class="card" href="https://zna544.github.io/shisan/" target="_blank" rel="noopener">
+        <span class="badge">資産</span>
+        <div class="card-title">AI資産配分＆市況アナライザー</div>
+        <div class="card-desc">資産配分と市況を確認・分析するツール</div>
+      </a>
+
+      <a class="card" href="https://zna544.github.io/douga/" target="_blank" rel="noopener">
+        <span class="badge">動画</span>
+        <div class="card-title">HLS (.m3u8) 動画解析・保存ツール</div>
+        <div class="card-desc">HLS形式の動画の解析・保存用ツール</div>
+      </a>
+
+      <a class="card" href="https://zna544.github.io/pacman/" target="_blank" rel="noopener">
+        <span class="badge">ゲーム</span>
+        <div class="card-title">パックマン（RETRO DOT-EATER 1980）</div>
+        <div class="card-desc">昔ながらのレトロ風パックマン（ドットイート）ゲーム</div>
+      </a>
+    </div>
+
+    <footer>
+      マイアプリ一覧
+    </footer>
+  </div>
+</body>
+</html>
